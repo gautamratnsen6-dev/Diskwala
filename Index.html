@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diskwala Downloader</title>
+<style>
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px 15px;
+}
+input {
+  width: 85%;
+  max-width: 500px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+}
+button {
+  background: #22c55e;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<h1>Diskwala Downloader</h1>
+<p>Disc & TeraBox Video Downloader</p>
+<input type="url" id="url" placeholder="Paste your video link here">
+<br>
+<button onclick="downloadVideo()">Download Video</button>
+<p id="status"></p>
+<script>
+function downloadVideo() {
+  const url = document.getElementById("url").value.trim();
+  document.getElementById("status").textContent = url
+    ? "Download service not connected yet."
+    : "Please enter a video link.";
+}
+</script>
+</body>
+</html>
